@@ -4,7 +4,7 @@
 
 ---
 
-## Product Photo
+## Product DEMO
 
 https://github.com/user-attachments/assets/b6d34468-cbd0-49bc-9e1c-14113d08942b
 
